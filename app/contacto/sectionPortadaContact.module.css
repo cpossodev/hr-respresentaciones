@@ -6,7 +6,7 @@
     width: 100%;
     max-width: 1920px;
     height: 320px;
-    background-image: url("/assetsContact/bannerTopContact1920.jpg");
+    background-image: url("/assetsContact/bannerPortada1920Contact.jpg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -79,7 +79,7 @@
 @media screen and (max-width: 1440px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/bannerTopContact1440.jpg");
+        background-image: url("/assetsContact/bannerPortada1440Contact.jpg");
    
     }
 
@@ -90,7 +90,7 @@
 @media screen and (max-width: 1080px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/bannerTopContact1080.jpg");
+        background-image: url("/assetsContact/bannerPortada1080Contact.jpg");
         height: 420px;
     }
 
@@ -101,7 +101,7 @@
 @media screen and (max-width: 920px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/bannerTopContact920.jpg");
+        background-image: url("/assetsContact/bannerPortada920Contact.jpg");
         margin-top: 70px;
      
     }
@@ -113,15 +113,13 @@
 @media screen and (max-width: 680px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/bannerTopContact680.jpg");
+        background-image: url("/assetsContact/bannerPortada680Contact.jpg");
         height: 380px;
     }
 
-.boxBannerSloganContact {
-      width: 55%;
-}
-
-
+    .boxBannerSloganContact {
+        width: 55%;
+    }
 
 }
 
@@ -130,7 +128,7 @@
 @media screen and (max-width: 520px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/bannerTopContact520.jpg");
+        background-image: url("/assetsContact/bannerPortada520Contact.jpg");
         height: 320px;
     }
 
