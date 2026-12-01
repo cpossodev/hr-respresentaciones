@@ -1,0 +1,95 @@
+.contentAllFormContact {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 760px;
+}
+
+
+.contentFormContact {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    width: 320px;
+    height: auto;
+}
+
+.boxTitleFormContact {
+    margin-bottom: 40px;
+}
+
+.boxTitleFormContact h2 {
+    font-size: 1.3em;
+    font-family: 'Montserrat', sans-serif;
+    color: #1D1C3D;
+    margin-bottom: 10px;
+    font-weight: 500;
+
+}
+
+
+.boxTitleFormContact p {
+    font-size: 0.8em;
+    font-family: 'Montserrat', sans-serif;
+    color: #0d7771;
+
+}
+
+
+.formContact {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 0px;
+    width: 100%;
+}
+
+.inputFormContact {
+    all: unset;
+    width: 100%;
+    padding: 20px 0px 20px 0px;
+    border-bottom: 1px solid #808080;
+    font-size: 0.7em;
+    font-family: 'Montserrat', sans-serif;
+    color: #000000;
+
+}
+
+.inputFormContact:focus {
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.2s ease-in-out;
+    
+
+}
+
+
+.inputPhone {
+    margin-bottom: 40px;
+}
+
+.buttonFormContact {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    width: 320px;
+    height: 40px;
+    background-color: #2CB4AE;
+    color: #ffffff;
+    cursor: pointer;
+
+}
+
+
+.buttonFormContact:hover {
+    background-color: #0d7771;
+    color: #ffffff;
+    transition: all 0.3s ease-in-out;
+}
+
+

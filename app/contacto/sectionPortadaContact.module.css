@@ -1,0 +1,156 @@
+.allContentBannerContact {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1920px;
+    height: 320px;
+    background-image: url("/assetsContact/bannerTopContact1920.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment:local;
+
+}
+
+.boxBannerSloganContact {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    width: 45%;
+    height: 100%;
+    opacity: 0;
+    background-color: rgba( 44, 180, 174, 0.7);
+    border-bottom-right-radius: 120px;
+    animation: animateBoxBanner 0.7s ease-in-out forwards;
+
+}
+
+.textContactanos, .textTitleHorario, .textHorario {
+    font-family: "Outfit", sans-serif ;
+    animation: animateBoxBanner 0.7s ease-in-out forwards;
+    animation-delay: 0.3s;
+    text-align: left;
+    color: #ffffff;
+    width: 75%;
+    opacity: 0;
+
+
+}
+
+
+.textContactanos {
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+
+
+.textTitleHorario {
+    font-size: 1.2em;
+    font-weight: 300;
+}
+
+
+.textHorario {
+    font-size: 1em;
+    font-weight: 200;
+    letter-spacing: 0.5pt;
+}
+
+
+
+@keyframes animateBoxBanner {
+    
+    from {
+        transform: translateX(-50px); 
+        opacity: 0;                  
+    }
+
+    to {
+        transform: translateX(0);     
+        opacity: 1;                   
+    }
+
+}
+
+@media screen and (max-width: 1440px) {
+ 
+    .allContentBannerContact {
+        background-image: url("/assetsContact/bannerTopContact1440.jpg");
+   
+    }
+
+
+}
+
+
+@media screen and (max-width: 1080px) {
+ 
+    .allContentBannerContact {
+        background-image: url("/assetsContact/BannerTopContact1080.jpg");
+        height: 420px;
+    }
+
+
+}
+
+
+@media screen and (max-width: 920px) {
+ 
+    .allContentBannerContact {
+        background-image: url("/assetsContact/BannerTopContact920.jpg");
+        margin-top: 70px;
+     
+    }
+
+
+}
+
+
+@media screen and (max-width: 680px) {
+ 
+    .allContentBannerContact {
+        background-image: url("/assetsContact/BannerTopContact680.jpg");
+        height: 380px;
+    }
+
+.boxBannerSloganContact {
+      width: 55%;
+}
+
+
+
+}
+
+
+
+@media screen and (max-width: 520px) {
+ 
+    .allContentBannerContact {
+        background-image: url("/assetsContact/BannerTopContact520.jpg");
+        height: 320px;
+    }
+
+    .boxBannerSloganContact {
+        width: 65%;
+    }
+
+}
+
+
+
+@media screen and (max-width: 520px) {
+ 
+    .allContentBannerContact {
+        background-image: url("/assetsContact/BannerTopContact520.jpg");
+        height: 320px;
+    }
+
+    .boxBannerSloganContact {
+        width: 70%;
+    }
+
+}

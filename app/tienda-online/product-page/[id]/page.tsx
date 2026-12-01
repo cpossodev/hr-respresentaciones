@@ -71,7 +71,7 @@ const producto = await prisma.producto.findUnique({
 
   const mensajeWhatsApp = encodeURIComponent(
     `Hola, me contacto para cotizar el producto ${producto.nombreProd} ${producto.modeloProd} con código: ${producto.codigo} desde la página web.`
-    ); const urlWhatsAppCotizar = `https://wa.me/593992818717?text=${mensajeWhatsApp}`;
+    ); const urlWhatsAppCotizar = `https://wa.me/593963956870?text=${mensajeWhatsApp}`;
 
 
     return (
