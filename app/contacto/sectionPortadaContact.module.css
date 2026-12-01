@@ -90,7 +90,7 @@
 @media screen and (max-width: 1080px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/BannerTopContact1080.jpg");
+        background-image: url("/assetsContact/bannerTopContact1080.jpg");
         height: 420px;
     }
 
@@ -101,7 +101,7 @@
 @media screen and (max-width: 920px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/BannerTopContact920.jpg");
+        background-image: url("/assetsContact/bannerTopContact920.jpg");
         margin-top: 70px;
      
     }
@@ -113,7 +113,7 @@
 @media screen and (max-width: 680px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/BannerTopContact680.jpg");
+        background-image: url("/assetsContact/bannerTopContact680.jpg");
         height: 380px;
     }
 
@@ -130,22 +130,7 @@
 @media screen and (max-width: 520px) {
  
     .allContentBannerContact {
-        background-image: url("/assetsContact/BannerTopContact520.jpg");
-        height: 320px;
-    }
-
-    .boxBannerSloganContact {
-        width: 65%;
-    }
-
-}
-
-
-
-@media screen and (max-width: 520px) {
- 
-    .allContentBannerContact {
-        background-image: url("/assetsContact/BannerTopContact520.jpg");
+        background-image: url("/assetsContact/bannerTopContact520.jpg");
         height: 320px;
     }
 
@@ -154,3 +139,4 @@
     }
 
 }
+
