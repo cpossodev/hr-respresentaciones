@@ -10,8 +10,8 @@ export const defaultSEO = {
     images: [
       {
         url: "https://www.hrrepresentaciones.com/seoFolder/openGraph.jpg",
-        width: 600,
-        height: 600,
+        width: 1200,
+        height: 630,
         alt: "HR Representaciones - Equipos Científicos y de Laboratorio",
       },
     ],
