@@ -1,17 +1,18 @@
 export const defaultSEO = {
-  title: "HR Representaciones",
-  description: "Plataforma e-commerce de HR Representaciones",
+
+  title: "HR Representaciones | Equipos Científicos y de Laboratorio en Ecuador",
+  description: "Importadores y distribuidores de equipos científicos, instrumentos de medición, reactivos, consumibles y suministros para laboratorios, industria, educación y salud en Ecuador.",
   openGraph: {
     type: "website",
     locale: "es_EC",
-    url: "https://hrrepresentaciones.com",
+    url: "https://www.hrrepresentaciones.com",
     site_name: "HR Representaciones",
     images: [
       {
-        url: "https://hrrepresentaciones.com/images/logo.png",
-        width: 800,
-        height: 600,
-        alt: "Logo HR Representaciones",
+        url: "https://www.hrrepresentaciones.com/seoFolder/openGraph.jpg",
+        width: 1200,
+        height: 630,
+        alt: "HR Representaciones - Equipos Científicos y de Laboratorio",
       },
     ],
   },
@@ -20,4 +21,5 @@ export const defaultSEO = {
     site: "@HRRepresentaciones",
     cardType: "summary_large_image",
   },
+
 };
