@@ -74,21 +74,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           content={defaultSEO.twitter.cardType} 
           />
       
-
         <meta 
           name="twitter:site" 
           content={defaultSEO.twitter.site} />
       
-
         <meta 
           name="twitter:creator" 
           content={defaultSEO.twitter.handle} />
 
-
         <meta 
           name="twitter:title" 
           content={defaultSEO.title} />
-
 
         <meta
           name="twitter:description"
@@ -99,7 +95,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           name="twitter:image"
           content={defaultSEO.openGraph.images[0].url}
         />
-
 
         <meta
           name="keywords"
